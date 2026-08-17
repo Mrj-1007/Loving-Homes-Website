@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <nav class="main-nav solid">
+        <a href="index.html" class="logo">
+            <img src="pictures/logo.png" alt="logo">
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="package.html">Packages</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </div>
+
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section class="contact">
+        <div class="contact-content">
+            <h1>Contact Us</h1>
+            <p>We are readily available to offer our services.</p> <p> Fill in this form.</p>
+            <form action="submit_contact.php" method="post" class="contact-form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="number"> Phone Number</label>
+                <input type="tel" id="number" name="number" required>
+
+                <label for="email"> Email Address</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="country"> Country</label>
+                <input type="text" id="country" name="country" required>
+
+                <label for="problem"> Problem / Message</label>
+                <textarea  id="problem" name="problem" rows="5" required></textarea>
+
+                <button type="submit"> Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>2026 Loving Homes</p>
+            <p>Email: info@lovinghomes.com / Phone: +123 456 7890</p>
+        </div>
+    </footer>
+    <script src="javascript.js"></script>
+</body>
+</html>
